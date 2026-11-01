@@ -1,5 +1,9 @@
 # Knowledge Base Update Log
 
+## 2026-11-01
+
+* **DDoS defense**: Added a DDoS detection and mitigation concept recording the largest single attack at up to approximately 750,000 unique source IP addresses, measured by Jordan's tools, with compromised and misconfigured hosts across attacks and customer service maintained; attack date, vector, bandwidth, and mitigation mechanics remain open.
+
 ## 2026-08-11
 
 * **ISPRIME technical leadership**: Confirmed that Jordan led major technical projects and engineering work throughout his entire time at ISPRIME, representing more than 15 years across the documented 2001-2014 and 2018-2019 tenures.

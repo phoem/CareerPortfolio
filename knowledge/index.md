@@ -39,6 +39,7 @@ The bundle targets OKF v0.2. Concepts use structured authorship, verification, p
 * [PrimeFlow](PrimeFlow/README.md) - NetFlow v5 collector daemon with a modular pipeline and companion flow generator.
 * [PrimeDump](PrimeDump/README.md) - Real-time libpcap-based packet analysis and mitigation support.
 * [PrimeDNSTop](PrimeDNSTop/README.md) - DNS traffic monitoring and recursion-attack analysis.
+* [DDoS Detection and Mitigation](DDoS_Defense/README.md) - ISPRIME DDoS defenses that kept customers online through attacks involving up to approximately 750,000 unique source IPs.
 
 # Operating Systems and Embedded Software
 

@@ -28,7 +28,7 @@ Jordan built the custom HTTP/CDN serving software and substantial supporting inf
 - [VirtualDir](/VirtualDir/README.md), a FreeBSD kernel pathname-virtualization module;
 - [PrimeDump](/PrimeDump/README.md), packet-analysis tooling;
 - [PrimeDNSTop](/PrimeDNSTop/README.md), DNS-monitoring tooling;
-- DDoS detection and mitigation software;
+- [DDoS detection and mitigation software](/DDoS_Defense/README.md);
 - monitoring, telemetry, authentication, security, deployment, and infrastructure-management systems.
 - Personally developed health-check and monitoring systems including `sitecheck`, `slugd`, and `php-seclogd`.
 
