@@ -14,7 +14,7 @@ Agents working in this repository must preserve factual accuracy, avoid inventin
    - Software Architect
    - Backend / Infrastructure Engineer
 3. `applications/<company>/<posting>/` contains one isolated package per real job posting.
-4. `designs/` contains reusable rendering designs and the repository default.
+4. `designs/` contains reusable rendering designs and the repository default; `page_designs/` contains reusable shareable web-page designs.
 5. `docs/workflows/RESUME_WORKFLOW.md` defines the detailed operating process.
 6. `docs/workflows/ATS_VALIDATION.md` defines the ATS validation and revision-loop process.
 7. `docs/workflows/APPLICATION_STATUS.md` defines application lifecycle tracking and uncertainty rules.

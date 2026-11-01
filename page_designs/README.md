@@ -1,0 +1,21 @@
+# Page Designs
+
+The `page_designs/` directory stores reusable designs for shareable web pages, such as profile pages published as Claude artifacts.
+
+These are separate from `designs/`, which controls DOCX and PDF resume rendering. In this repository "artifacts" also refers to generated DOCX and PDF files, so web-page templates use the name *page designs* to avoid confusion.
+
+Each design lives in `page_designs/<design-name>/` and contains:
+
+- `design.json` — name, description, format, fonts, the sections and their knowledge sources, and any published instances;
+- `template.html` — the reference page;
+- `README.md` — layout, features, editing rules, and publishing steps.
+
+Available designs:
+
+- `man-page-profile` — one-page professional profile typeset as a FreeBSD man page, with engineer, architect, and infrastructure lens views.
+
+## Rules
+
+- Page designs control presentation only. Every factual claim must come from `knowledge/` or a canonical generic resume, following the same evidence rules as resumes.
+- Pages are not built or validated by CI. They are published manually through the Claude Artifact tool.
+- Published pages are private by default. Sharing is Jordan's decision.

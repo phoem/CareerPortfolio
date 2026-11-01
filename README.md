@@ -147,6 +147,14 @@ Reusable rendering designs live under `designs/`.
 
 See `designs/README.md` and ADR 0016.
 
+## Page Designs
+
+Reusable designs for shareable web pages, such as a profile published as a Claude artifact, live under `page_designs/`. Each design has `design.json` metadata, a `template.html` reference page, and a README with editing and publishing rules.
+
+- `page_designs/man-page-profile/` — one-page professional profile typeset as a FreeBSD man page.
+
+See `page_designs/README.md` and ADR 0026.
+
 ## Career Knowledge Base
 
 The `knowledge/` directory is the factual source of truth for project descriptions used across resumes and interview preparation.

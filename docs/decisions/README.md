@@ -41,6 +41,7 @@ ADRs are immutable historical records. When a decision changes, add a new ADR th
 | [0023](0023-commit-every-retained-ats-validation-pass.md) | Commit every retained ATS validation pass | Accepted |
 | [0024](0024-use-ci-as-the-single-writer-for-resume-pass-outputs.md) | Use CI as the single writer for resume-pass outputs | Accepted |
 | [0025](0025-track-application-status-separately.md) | Track application status separately from preparation status | Accepted |
+| [0026](0026-store-reusable-page-designs.md) | Store reusable page designs | Accepted |
 
 ## Creating a new ADR
 
