@@ -6,7 +6,7 @@ A shareable one-page professional profile, published as a Claude artifact and ty
 
 ## Features
 
-- **Role lenses.** The Synopsis line `newman [--engineer | --architect | --infrastructure]` switches the Description section between summaries based on the three generic resumes. Each lens has its own link, such as `<artifact-url>#infrastructure`. The default lens is `architect`.
+- **Role lenses.** The Synopsis line `newman [--engineer | --architect | --infrastructure]` switches lenses, following the lens contract in [page_designs/README.md](../README.md). Each lens changes the headline, the Description summary, the order of the scale tiles, and the order of the Selected work cards. Headlines and summaries are elements marked `data-lens-show`. The orders are set in the `LENS_ORDER` object in the page script, using each tile's and card's `data-key`. Each lens has its own link, such as `<artifact-url>#infrastructure`. The default lens is `architect`.
 - **Scale tiles.** Six tiles in a 3×2 grid (2×3 on phones). Keep the count a multiple of 6 or change the grid.
 - **Featured diagram.** An inline SVG of the PrimeHTTPD process architecture. It uses theme tokens only, so it works in light and dark.
 - **History timeline.** Generated from the `roles` array in the page script on a 2000–2027 axis. Roles with `lead: true` are drawn in the accent color.
@@ -26,5 +26,5 @@ A shareable one-page professional profile, published as a Claude artifact and ty
 1. Copy `template.html` to a working file and edit it.
 2. Publish it with the Claude Artifact tool. Pass `icon: "terminal"` on the first publish.
 3. Published artifacts are private until shared from the page's Share menu.
-4. Record each new published instance in `design.json` under `published_instances`.
+4. Record each published page in `page_designs/PUBLISHED.json`, the only list of published pages.
 5. If the reference instance changes, copy the updated page back into `template.html`.

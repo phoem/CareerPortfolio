@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "pages": [
+    {
+      "id": "general-profile",
+      "url": "https://claude.ai/artifact/9mwmadTUrwTGMmNyuZ8jDp",
+      "design": "man-page-profile",
+      "purpose": "General shareable profile for job applications",
+      "application": null,
+      "source": "page_designs/man-page-profile/template.html",
+      "published": "2026-11-01",
+      "last_republished": "2026-11-01",
+      "last_verified": "2026-11-01",
+      "visibility": "private"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>Jordan Newman, Systems Engineer</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -236,7 +237,9 @@ code { background: var(--code); padding: 0.08em 0.35em; border-radius: 3px; }
     <h2>Name</h2>
     <div class="body">
       <h1>Jordan Newman</h1>
-      <p class="role"><strong>Systems engineer and architect.</strong> I design servers, kernel modules, and platforms, then run them in production. 25+ years, from a 65 Gbps CDN to today's cross-team delivery platform.</p>
+      <p class="role" data-lens-show="engineer"><strong>Senior software engineer.</strong> Systems, backend, security, and performance. 20+ years of C and operating-system work, from FreeBSD kernel modules to a C10K web server in production.</p>
+      <p class="role" data-lens-show="architect"><strong>Software architect who still writes the code.</strong> I design servers, kernel modules, and platforms, then run them in production. 25+ years, from a 65 Gbps CDN to today's cross-team delivery platform.</p>
+      <p class="role" data-lens-show="infrastructure"><strong>Backend and infrastructure engineer.</strong> Distributed systems, reliability, and networking. I built and ran hosting and CDN infrastructure across roughly 3,000–4,000 servers and 10 locations.</p>
     </div>
   </section>
 
@@ -278,13 +281,13 @@ code { background: var(--code); padding: 0.08em 0.35em; border-radius: 3px; }
   <section class="sec">
     <h2>Scale</h2>
     <div class="body">
-      <div class="scale">
-        <div class="stat"><div class="n">3–4k<small>servers</small></div><div class="l">Hosting and CDN infrastructure I architected and operated</div></div>
-        <div class="stat"><div class="n">65+<small>Gbps</small></div><div class="l">Peak traffic across 10 CDN locations and multiple datacenters</div></div>
-        <div class="stat"><div class="n">150k+</div><div class="l">Concurrent connections on PrimeHTTPD, the server I wrote in C</div></div>
-        <div class="stat"><div class="n">750k</div><div class="l">Unique source IPs in the largest DDoS attack I defended against. Customers stayed online.</div></div>
-        <div class="stat"><div class="n">~12<small>teams</small></div><div class="l">Supported today with reusable Azure Pipelines</div></div>
-        <div class="stat"><div class="n">10</div><div class="l">People led at once at ISPrime, where I trained most of the company</div></div>
+      <div class="scale" id="scale">
+        <div class="stat" data-key="servers"><div class="n">3–4k<small>servers</small></div><div class="l">Hosting and CDN infrastructure I architected and operated</div></div>
+        <div class="stat" data-key="gbps"><div class="n">65+<small>Gbps</small></div><div class="l">Peak traffic across 10 CDN locations and multiple datacenters</div></div>
+        <div class="stat" data-key="connections"><div class="n">150k+</div><div class="l">Concurrent connections on PrimeHTTPD, the server I wrote in C</div></div>
+        <div class="stat" data-key="ddos"><div class="n">750k</div><div class="l">Unique source IPs in the largest DDoS attack I defended against. Customers stayed online.</div></div>
+        <div class="stat" data-key="teams"><div class="n">~12<small>teams</small></div><div class="l">Supported today with reusable Azure Pipelines</div></div>
+        <div class="stat" data-key="people"><div class="n">10</div><div class="l">People led at once at ISPrime, where I trained most of the company</div></div>
       </div>
       <p class="scale-note">Server, location, and attack-source counts are approximate.</p>
     </div>
@@ -375,26 +378,26 @@ code { background: var(--code); padding: 0.08em 0.35em; border-radius: 3px; }
   <section class="sec">
     <h2>Selected work</h2>
     <div class="body">
-      <div class="work">
-        <article>
+      <div class="work" id="work">
+        <article data-key="kernel">
           <p class="kicker">Kernel · FreeBSD</p>
           <h3>VirtualDir</h3>
           <p>A loadable kernel module that intercepts <code>open</code>, <code>stat</code>, <code>lstat</code>, and directory reads to remap paths from runtime config. Many hosting environments shared one physical filesystem with no chroot jails and no application changes. It ran in production on about 30 servers for 5–8 years.</p>
           <ul class="tags"><li>kernel module</li><li>custom syscall</li><li>vdcli</li></ul>
         </article>
-        <article>
+        <article data-key="nexus">
           <p class="kicker">Agentic AI · Active project</p>
           <h3>Nexus</h3>
           <p>A local-first control plane for AI agents. Every tool call passes a default-deny permission check, risky actions wait for human approval, workflows are declarative YAML DAGs, and every task-state transition is audited. Includes model routing with circuit breakers, a CLI, a React UI, and a Tauri desktop app.</p>
           <ul class="tags"><li>TypeScript</li><li>SQLite</li><li>MCP</li><li>Tauri</li></ul>
         </article>
-        <article>
+        <article data-key="network">
           <p class="kicker">Network · Security</p>
           <h3>Traffic and attack tooling</h3>
           <p>Wrote the tools we used to see and stop attacks, including one from up to about 750,000 compromised or misconfigured hosts that our customers rode out without losing service. <b>PrimeDump</b> decodes packets live via libpcap with IPFW hooks. <b>PrimeDNSTop</b> spots DNS recursion attacks. <b>PrimeBGP</b> is a passive BGP4 speaker that stores prefixes in a red-black tree. <b>PrimeFlow</b> collects NetFlow v5.</p>
           <ul class="tags"><li>libpcap</li><li>BGP4</li><li>NetFlow</li><li>DDoS</li></ul>
         </article>
-        <article>
+        <article data-key="open-source">
           <p class="kicker">Open source · Rust</p>
           <h3>secretspec: Azure Key Vault provider</h3>
           <p>A merged contribution to <code>cachix/secretspec</code> adding <code>akv://</code> secrets, with service-principal, CLI, managed-identity, and workload-identity auth, sovereign-cloud support, and integration tests. <a href="https://github.com/cachix/secretspec/pull/132" target="_blank" rel="noopener">PR #132</a>, 14 files, +1,216 lines.</p>
@@ -491,12 +494,27 @@ code { background: var(--code); padding: 0.08em 0.35em; border-radius: 3px; }
   var lenses = ["engineer", "architect", "infrastructure"];
   var flags = document.querySelectorAll(".flag");
   var desc = document.getElementById("desc");
+  // What each lens leads with: scale tiles and Selected work cards, by data-key
+  var LENS_ORDER = {
+    engineer: { scale: ["connections", "servers", "gbps", "ddos", "teams", "people"], work: ["kernel", "network", "nexus", "open-source"] },
+    architect: { scale: ["servers", "teams", "people", "gbps", "connections", "ddos"], work: ["nexus", "kernel", "open-source", "network"] },
+    infrastructure: { scale: ["gbps", "servers", "ddos", "connections", "teams", "people"], work: ["network", "kernel", "nexus", "open-source"] }
+  };
+  function applyOrder(container, keys) {
+    if (!container) return;
+    keys.forEach(function (k) {
+      var el = container.querySelector('[data-key="' + k + '"]');
+      if (el) container.appendChild(el);
+    });
+  }
   function setLens(name, push) {
     if (lenses.indexOf(name) < 0) name = "architect";
     flags.forEach(function (f) { f.setAttribute("aria-pressed", String(f.dataset.lens === name)); });
-    desc.querySelectorAll("[data-lens-show]").forEach(function (el) {
+    document.querySelectorAll("[data-lens-show]").forEach(function (el) {
       el.style.display = el.dataset.lensShow === name ? "block" : "none";
     });
+    applyOrder(document.getElementById("scale"), LENS_ORDER[name].scale);
+    applyOrder(document.getElementById("work"), LENS_ORDER[name].work);
     desc.classList.remove("swap"); void desc.offsetWidth; desc.classList.add("swap");
     if (push) { try { history.replaceState(null, "", "#" + name); } catch (e) {} }
   }

@@ -42,6 +42,7 @@ ADRs are immutable historical records. When a decision changes, add a new ADR th
 | [0024](0024-use-ci-as-the-single-writer-for-resume-pass-outputs.md) | Use CI as the single writer for resume-pass outputs | Accepted |
 | [0025](0025-track-application-status-separately.md) | Track application status separately from preparation status | Accepted |
 | [0026](0026-store-reusable-page-designs.md) | Store reusable page designs | Accepted |
+| [0027](0027-track-profile-pages-and-lens-links.md) | Track profile pages and lens links | Accepted |
 
 ## Creating a new ADR
 

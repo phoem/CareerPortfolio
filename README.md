@@ -152,8 +152,9 @@ See `designs/README.md` and ADR 0016.
 Reusable designs for shareable web pages, such as a profile published as a Claude artifact, live under `page_designs/`. Each design has `design.json` metadata, a `template.html` reference page, and a README with editing and publishing rules.
 
 - `page_designs/default.json` selects the default page design.
+- `page_designs/PUBLISHED.json` lists every published page and its URL.
 
-See `page_designs/README.md` for the available designs, and ADR 0026.
+See `page_designs/README.md` for the available designs, lens links, and page upkeep, and ADRs 0026 and 0027.
 
 ## Career Knowledge Base
 

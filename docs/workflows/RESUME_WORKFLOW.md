@@ -42,6 +42,8 @@ All three should improve over time, but each should emphasize the same facts dif
 18. Create `APPLICATION_STATUS.json` with `status: not_applied` for a new package unless a later lifecycle state is already confirmed. Never infer the state of a historical package.
 19. Refresh `applications/STATUS.json` with `python scripts/update_application_status.py` and validate it with `--check`.
 20. Update the repository README and company package index when adding a new application package.
+21. Tell Jordan which profile page link fits the package. Use the `general-profile` entry in `page_designs/PUBLISHED.json` with the lens that matches the selected base resume: Senior Software Engineer → `#engineer`, Software Architect → `#architect`, Backend / Infrastructure Engineer → `#infrastructure`. Do not create a new artifact for this step. Mention whether the registry shows the page as `shared`; a page that is not shared cannot be opened by the company.
+22. Only when Jordan asks for a job-specific profile page, create one following "Job-specific pages" in `page_designs/README.md`: copy the default page design's template into the package as `PROFILE_PAGE.html`, tailor it using only documented facts, publish it, add a registry entry, and add `"profile_page": "<registry id>"` to `APPLICATION.json`.
 
 Application lifecycle tracking is independent of tailoring and ATS readiness. Follow `docs/workflows/APPLICATION_STATUS.md`; a submission-ready resume does not establish that an application was submitted.
 
@@ -198,6 +200,7 @@ When new facts are learned:
 6. Record the knowledge change in `knowledge/log.md` when meaningful.
 7. Record significant repository decisions in an ADR.
 8. Wait for the CI artifact and validation commits, pull them with `git pull --ff-only`, and review the completed pass before beginning another.
+9. Check published profile pages for the changed knowledge using the upkeep process in `page_designs/README.md`, and propose republishing any page that is now inaccurate.
 
 ## Incremental Builds and Full Rebuilds
 

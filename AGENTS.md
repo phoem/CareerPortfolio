@@ -64,6 +64,14 @@ Agents working in this repository must preserve factual accuracy, avoid inventin
 - Unknown design names are errors; do not silently substitute another design.
 - Designs control presentation only and must never change or invent factual resume content.
 
+## Published Pages
+
+- `page_designs/PUBLISHED.json` is the only list of published profile pages; other files point to it by registry `id`.
+- When an application package is complete, tell Jordan which lens link of the general profile page fits it. Create a job-specific page only when Jordan asks.
+- Every page design supports the engineer, architect, and infrastructure lenses defined in `page_designs/README.md`.
+- After a meaningful knowledge change, follow the upkeep process in `page_designs/README.md` and republish affected pages to the same URL only with Jordan's approval.
+- Only Jordan can confirm whether a page is shared; record `visibility` as he reports it.
+
 ## OKF Knowledge Capture
 
 The `knowledge/` directory targets Google Cloud's Open Knowledge Format v0.2. See `docs/OKF_PORTFOLIO.md` for the full repository conventions.

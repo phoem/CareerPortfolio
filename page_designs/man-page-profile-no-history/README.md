@@ -7,7 +7,7 @@ This is a variant of [man-page-profile](../man-page-profile/README.md) without t
 
 Because VirtualDir now has a deep-dive, its Selected work card was replaced with a KeepClean and StatCache card, and those two were removed from the "Also" line.
 
-The page runs Name, Synopsis, Description, Scale, Featured (PrimeHTTPD, VirtualDir), Selected work, Currently, Leadership, Tools, and See also. The layout, lenses, scale tiles, and light/dark toggle match `man-page-profile`.
+The page runs Name, Synopsis, Description, Scale, Featured (PrimeHTTPD, VirtualDir), Selected work, Currently, Leadership, Tools, and See also. The layout, lenses, scale tiles, and light/dark toggle match `man-page-profile`. The lenses use the same `data-key` values, so the KeepClean and StatCache card takes the `kernel` position that the VirtualDir card holds in the original.
 
 Use it when a shorter page fits better, such as when the full work history is already on the attached resume, or when the timeline's employment gaps and short roles would distract from the target role.
 
