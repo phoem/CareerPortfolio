@@ -3,9 +3,9 @@ type: Technology Experience
 title: Network Infrastructure and Datacenter Operations
 description: Confirmed ISPRIME experience with BGP, transit providers, peering, private inter-PoP fiber, DNS traffic steering, monitoring, and datacenter operations.
 tags: [networking, datacenter, pops, cisco, juniper, foundry, bgp, peering, dark-fiber, anycast, geodns, snmp, netflow]
-timestamp: 2026-08-02
 generated:
-  at: 2026-07-31T00:00:00Z
+  by: human/jordan-newman
+  at: 2026-08-02T00:00:00Z
 status: partial
 owner: Jordan Newman
 evidence_status: confirmed

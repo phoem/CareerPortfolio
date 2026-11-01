@@ -3,9 +3,9 @@ type: Infrastructure Platform
 title: CDN Platform
 description: Production hosting and content-delivery platform spanning thousands of servers, multiple locations, and custom systems software.
 tags: [cdn, distributed-systems, infrastructure, freebsd, networking, reliability]
-timestamp: 2026-08-02
 generated:
-  at: 2026-07-12T00:00:00Z
+  by: human/jordan-newman
+  at: 2026-08-02T00:00:00Z
 status: partial
 owner: Jordan Newman
 evidence_status: confirmed

@@ -3,8 +3,8 @@ type: Network Telemetry Project
 title: PrimeFlow
 description: NetFlow v5 collector daemon with a modular processing pipeline and companion packet-capture flow generator.
 tags: [netflow, netflow-v5, pcap, telemetry, networking, monitoring, isprime]
-timestamp: 2026-07-31
 generated:
+  by: human/jordan-newman
   at: 2026-07-31T00:00:00Z
 status: partial
 owner: Jordan Newman

@@ -4,7 +4,7 @@ title: DDoS Detection and Mitigation
 description: DDoS detection, analysis, and mitigation work at ISPRIME, including attacks involving up to approximately 750,000 unique source IP addresses.
 tags: [isprime, ddos, security, networking, mitigation, reliability]
 generated:
-  by: human/jordan-newman
+  by: agent/claude-opus-5-5
   at: 2026-11-01T00:00:00Z
 verified:
   - by: human/jordan-newman

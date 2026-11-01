@@ -3,9 +3,9 @@ type: Technology Experience
 title: Local AI and ML Experience
 description: Hands-on local-LLM tooling and ML-framework experience, primarily developed through personal projects.
 tags: [machine-learning, local-llm, lm-studio, llama-cpp, ollama, mlx, tensorflow, transformers]
-timestamp: 2026-08-02
 generated:
-  at: 2026-08-01T00:00:00Z
+  by: human/jordan-newman
+  at: 2026-08-02T00:00:00Z
 status: partial
 owner: Jordan Newman
 evidence_status: confirmed

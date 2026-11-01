@@ -3,7 +3,9 @@ type: Systems Portfolio
 title: Production Health Checking and Monitoring Systems
 description: Personally developed health-check and monitoring software for ISPRIME production infrastructure.
 tags: [monitoring, health-checks, observability, reliability, isprime, sitecheck, slugd, php-seclogd]
-timestamp: 2026-08-02
+generated:
+  by: human/jordan-newman
+  at: 2026-08-02T00:00:00Z
 status: partial
 owner: Jordan Newman
 evidence_status: confirmed

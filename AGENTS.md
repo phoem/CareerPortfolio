@@ -8,7 +8,7 @@ Agents working in this repository must preserve factual accuracy, avoid inventin
 
 ## Source-of-Truth Hierarchy
 
-1. `knowledge/` is the authoritative professional-knowledge source and MUST be maintained as an Open Knowledge Format (OKF) v0.1 knowledge bundle.
+1. `knowledge/` is the authoritative professional-knowledge source and MUST be maintained as an Open Knowledge Format (OKF) v0.2 knowledge bundle.
 2. `generic/` contains the three canonical reusable resumes:
    - Senior Software Engineer
    - Software Architect
@@ -66,15 +66,16 @@ Agents working in this repository must preserve factual accuracy, avoid inventin
 
 ## OKF Knowledge Capture
 
-The `knowledge/` directory targets Google Cloud's Open Knowledge Format v0.1.
+The `knowledge/` directory targets Google Cloud's Open Knowledge Format v0.2. See `docs/OKF_PORTFOLIO.md` for the full repository conventions.
 
 - Every non-reserved Markdown concept file MUST begin with parseable YAML frontmatter.
 - Every concept frontmatter block MUST contain a non-empty `type` field.
-- Use `title`, `description`, `tags`, `timestamp`, and `resource` when known and useful.
+- Use `title`, `description`, `tags`, and `resource` when known and useful.
+- Record authorship in `generated` (`by` and `at`) and confirmation in `verified`; do not use the legacy `timestamp` field for new or edited concepts.
 - Producer-defined metadata such as `status`, `owner`, `evidence_status`, and `deployment` MAY be added.
 - `index.md` and `log.md` are reserved OKF filenames and must follow OKF conventions.
 - Use normal Markdown links to connect related concepts.
-- Use a `# Citations` section when claims rely on external sources.
+- Record external provenance in frontmatter `sources` with stable IDs, and use source-keyed footnotes when a specific claim needs attribution.
 - Preserve unknown frontmatter fields when editing.
 - Do not create separate `project.okf.yaml` files; OKF knowledge lives in Markdown concept documents with YAML frontmatter.
 

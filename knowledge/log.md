@@ -3,6 +3,8 @@
 ## 2026-11-01
 
 * **DDoS defense**: Added a DDoS detection and mitigation concept recording the largest single attack at up to approximately 750,000 unique source IP addresses, measured by Jordan's tools, with compromised and misconfigured hosts across attacks and customer service maintained; attack date, vector, bandwidth, and mitigation mechanics remain open.
+* **OKF v0.2 metadata migration**: Replaced the legacy `timestamp` field with `generated.by` and `generated.at` in CDN Platform, Cloud Platform Experience, Local AI and ML Experience, Network Infrastructure, PrimeBGP, PrimeFlow, and Production Health Monitoring, keeping each timestamp as the last meaningful content update. Moved Open Source Contributions citations into frontmatter `sources` with source-keyed footnotes. No factual content changed.
+* **Provenance correction**: Changed the DDoS concept's `generated.by` to `agent/claude-opus-5-5`, because the agent drafted the text from Jordan's confirmed answers; Jordan's confirmation remains in `verified`.
 
 ## 2026-08-11
 

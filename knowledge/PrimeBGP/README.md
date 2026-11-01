@@ -3,8 +3,8 @@ type: Network Software Project
 title: PrimeBGP
 description: Passive BGP4 speaker for receiving route updates and maintaining learned prefixes for policy-based rerouting.
 tags: [bgp, bgp4, routing, networking, red-black-tree, isprime]
-timestamp: 2026-07-31
 generated:
+  by: human/jordan-newman
   at: 2026-07-31T00:00:00Z
 status: partial
 owner: Jordan Newman

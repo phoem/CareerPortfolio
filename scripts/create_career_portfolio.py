@@ -138,7 +138,7 @@ This repository is the authoritative professional-knowledge, resume, and applica
 
 ## Structure
 
-- `knowledge/` contains confirmed professional knowledge in Open Knowledge Format (OKF) v0.1.
+- `knowledge/` contains confirmed professional knowledge in Open Knowledge Format (OKF) v0.2.
 - `generic/` contains reusable resume sources and generated artifacts.
 - `applications/<company>/<posting>/` contains an isolated package and authoritative application-status record for each job posting.
 - `applications/STATUS.json` is the generated master application-status index.
@@ -257,7 +257,7 @@ No architecture decisions have been recorded yet.
 
 def knowledge_index() -> str:
     return """---
-okf_version: "0.1"
+okf_version: "0.2"
 ---
 
 # Career Knowledge Base

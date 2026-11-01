@@ -85,7 +85,7 @@ Ask fewer questions when the existing knowledge base already supplies sufficient
 
 ## OKF Knowledge Base
 
-The `knowledge/` directory is an Open Knowledge Format (OKF) v0.1 knowledge bundle based on the Google Cloud specification.
+The `knowledge/` directory is an Open Knowledge Format (OKF) v0.2 knowledge bundle based on the Google Cloud specification.
 
 OKF uses a directory tree of Markdown files with YAML frontmatter. It does **not** use `project.okf.yaml` files.
 
@@ -94,12 +94,12 @@ OKF uses a directory tree of Markdown files with YAML frontmatter. It does **not
 - Each concept is a UTF-8 Markdown file.
 - Every non-reserved concept file must begin with YAML frontmatter.
 - `type` is required and must be non-empty.
-- Recommended metadata includes `title`, `description`, `resource`, `tags`, and `timestamp`.
+- Recommended metadata includes `title`, `description`, `resource`, `tags`, `generated`, and `verified`. Do not use the legacy `timestamp` field for new or edited concepts.
 - Repository-specific extensions may include `status`, `owner`, `evidence_status`, `deployment`, and other useful fields.
 - `index.md` is reserved for progressive-disclosure navigation.
 - `log.md` is reserved for chronological knowledge updates.
 - Concepts should use ordinary Markdown links to related concepts.
-- External evidence should be listed under `Citations` when applicable.
+- External evidence should be recorded in frontmatter `sources` with stable IDs, with source-keyed footnotes for claim-level attribution.
 - Unknown metadata and body fields must be preserved during round-trip edits.
 
 See `docs/OKF_PORTFOLIO.md` for the local conventions used in this repository.
@@ -122,7 +122,6 @@ Use only sections supported by known facts:
 - Resume-ready descriptions
 - Interview discussion points
 - Open Questions
-- Citations
 
 Not every concept needs every section immediately.
 

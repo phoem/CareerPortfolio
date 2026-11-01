@@ -3,7 +3,9 @@ type: Technology Experience
 title: Cloud Platform Experience
 description: Confirmed direct experience with Amazon Web Services, Google Cloud Platform, and Microsoft Azure, with service-level scope still to be documented.
 tags: [cloud, aws, gcp, azure]
-timestamp: 2026-08-02
+generated:
+  by: human/jordan-newman
+  at: 2026-08-02T00:00:00Z
 status: partial
 owner: Jordan Newman
 evidence_status: confirmed

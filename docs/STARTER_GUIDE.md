@@ -133,7 +133,7 @@ For one application package:
 
 ```markdown
 ---
-okf_version: "0.1"
+okf_version: "0.2"
 ---
 
 # Career Knowledge Base
