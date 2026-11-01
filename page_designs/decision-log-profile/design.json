@@ -1,0 +1,97 @@
+{
+  "name": "decision-log-profile",
+  "description": "Shareable professional profile presented as an engineering decision log: key work written as Context, Decision, and Consequences records, with role lenses that reorder the records.",
+  "format": "claude-artifact-html",
+  "template": "template.html",
+  "published_pages": "page_designs/PUBLISHED.json",
+  "fonts": {
+    "display": "Schibsted Grotesk",
+    "body": "Source Serif 4",
+    "mono": "JetBrains Mono"
+  },
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "theme_default": "viewer-setting",
+  "theme_toggle": true,
+  "lenses": {
+    "engineer": {
+      "resume": "generic/Jordan_Newman_Generic_Senior_Software_Engineer_Resume.md",
+      "label": "Senior Software Engineer"
+    },
+    "architect": {
+      "resume": "generic/Jordan_Newman_Generic_Software_Architect_Resume.md",
+      "label": "Software Architect"
+    },
+    "infrastructure": {
+      "resume": "generic/Jordan_Newman_Generic_Backend_Infrastructure_Resume.md",
+      "label": "Backend / Infrastructure Engineer"
+    }
+  },
+  "default_lens": "architect",
+  "lens_changes": [
+    "headline",
+    "description",
+    "scale_order",
+    "selected_work_order"
+  ],
+  "selected_work": "decision records",
+  "sections": {
+    "name": [
+      "knowledge/Professional_Profile/README.md",
+      "knowledge/Career_Timeline/README.md",
+      "knowledge/Programming_Language_Experience/README.md",
+      "knowledge/PrimeHTTPD/README.md",
+      "knowledge/CDN_Platform/README.md",
+      "knowledge/Advantive_Role/README.md"
+    ],
+    "description": [
+      "generic/"
+    ],
+    "scale": [
+      "knowledge/CDN_Platform/README.md",
+      "knowledge/PrimeHTTPD/README.md",
+      "knowledge/DDoS_Defense/README.md",
+      "knowledge/Advantive_Role/README.md",
+      "knowledge/ISPrime_Technical_Leadership/README.md"
+    ],
+    "records": {
+      "primehttpd": [
+        "knowledge/PrimeHTTPD/README.md",
+        "knowledge/CDN_Platform/README.md"
+      ],
+      "virtualdir": [
+        "knowledge/VirtualDir/README.md"
+      ],
+      "pipelines": [
+        "knowledge/Advantive_Role/README.md",
+        "knowledge/Developer_Productivity_Experience/README.md"
+      ],
+      "nexus-permissions": [
+        "knowledge/Nexus_AI_Harness/README.md"
+      ],
+      "nexus-tauri": [
+        "knowledge/Nexus_AI_Harness/README.md"
+      ],
+      "secretspec": [
+        "knowledge/Open_Source_Contributions/README.md"
+      ]
+    },
+    "also_built": [
+      "knowledge/KeepClean/README.md",
+      "knowledge/StatCache/README.md",
+      "knowledge/PrimeDump/README.md",
+      "knowledge/PrimeDNSTop/README.md",
+      "knowledge/PrimeBGP/README.md",
+      "knowledge/PrimeFlow/README.md",
+      "knowledge/Production_Health_Monitoring/README.md"
+    ],
+    "leadership": [
+      "knowledge/ISPrime_Technical_Leadership/README.md"
+    ],
+    "contact": [
+      "knowledge/Professional_Profile/README.md"
+    ]
+  }
+}

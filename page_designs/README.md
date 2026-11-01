@@ -28,6 +28,7 @@ Available designs:
 
 - `man-page-profile` — one-page professional profile typeset as a FreeBSD man page, with engineer, architect, and infrastructure lens views.
 - `man-page-profile-no-history` — the same profile with History replaced by a Leadership section and a VirtualDir deep-dive. Repository default.
+- `decision-log-profile` — profile presented as an engineering decision log, with key work written as Context, Decision, and Consequences records.
 
 ## Lens contract
 
