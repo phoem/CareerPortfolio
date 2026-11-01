@@ -59,6 +59,19 @@ code { background: var(--code); padding: 0.08em 0.35em; border-radius: 3px; }
 }
 .manbar.foot { border-bottom: 0; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 56px; }
 .manbar .mid { text-align: center; }
+.manbar { align-items: center; }
+.bar-end { display: inline-flex; align-items: center; gap: 12px; }
+.theme-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 500 11px/1 var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--muted); background: var(--surface); cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 999px; padding: 5px 10px 5px 8px;
+  transition: color .15s, border-color .15s;
+}
+.theme-btn:hover { color: var(--accent); border-color: var(--accent); }
+.theme-btn .i-sun { display: none; }
+.theme-btn[data-target="light"] .i-sun { display: block; }
+.theme-btn[data-target="light"] .i-moon { display: none; }
 @media (max-width: 560px) { .manbar .mid { display: none; } }
 
 /* section grid */
@@ -208,8 +221,15 @@ code { background: var(--code); padding: 0.08em 0.35em; border-radius: 3px; }
 </style>
 
 <div class="page">
-  <header class="manbar" aria-hidden="true">
-    <span>NEWMAN(1)</span><span class="mid">Systems Engineering Manual</span><span>NEWMAN(1)</span>
+  <header class="manbar">
+    <span aria-hidden="true">NEWMAN(1)</span><span class="mid" aria-hidden="true">Systems Engineering Manual</span>
+    <span class="bar-end"><span aria-hidden="true">NEWMAN(1)</span>
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch theme">
+        <svg class="i-moon" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M13.5 10.2A6 6 0 0 1 5.8 2.5a6 6 0 1 0 7.7 7.7z" fill="currentColor"/></svg>
+        <svg class="i-sun" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3"/></g></svg>
+        <span id="theme-label">dark</span>
+      </button>
+    </span>
   </header>
 
   <section class="sec name">
@@ -482,6 +502,35 @@ code { background: var(--code); padding: 0.08em 0.35em; border-radius: 3px; }
   }
   flags.forEach(function (f) { f.addEventListener("click", function () { setLens(f.dataset.lens, true); }); });
   setLens((location.hash || "").slice(1), false);
+
+  // Theme toggle: follows the viewer's light/dark setting until they choose one here
+  var root = document.documentElement;
+  var themeBtn = document.getElementById("theme-btn");
+  var themeLabel = document.getElementById("theme-label");
+  var darkQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+  function currentTheme() {
+    var t = root.getAttribute("data-theme");
+    if (t === "light" || t === "dark") return t;
+    return darkQuery && darkQuery.matches ? "dark" : "light";
+  }
+  function renderThemeBtn() {
+    var target = currentTheme() === "dark" ? "light" : "dark";
+    themeBtn.dataset.target = target;
+    themeLabel.textContent = target;
+    themeBtn.setAttribute("aria-label", "Switch to " + target + " theme");
+  }
+  try {
+    var saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
+  } catch (e) {}
+  themeBtn.addEventListener("click", function () {
+    var next = currentTheme() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    renderThemeBtn();
+  });
+  if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", renderThemeBtn);
+  renderThemeBtn();
 
   // Copy buttons
   document.querySelectorAll(".copy").forEach(function (b) {

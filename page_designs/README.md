@@ -13,6 +13,7 @@ Each design lives in `page_designs/<design-name>/` and contains:
 Available designs:
 
 - `man-page-profile` — one-page professional profile typeset as a FreeBSD man page, with engineer, architect, and infrastructure lens views.
+- `man-page-profile-no-history` — the same profile with History replaced by a Leadership section and a VirtualDir deep-dive.
 
 ## Rules
 

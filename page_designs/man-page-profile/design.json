@@ -16,6 +16,8 @@
     "mono": "IBM Plex Mono"
   },
   "themes": ["light", "dark"],
+  "theme_default": "viewer-setting",
+  "theme_toggle": true,
   "lenses": {
     "engineer": "generic/Jordan_Newman_Generic_Senior_Software_Engineer_Resume.md",
     "architect": "generic/Jordan_Newman_Generic_Software_Architect_Resume.md",

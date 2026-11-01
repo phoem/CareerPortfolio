@@ -10,6 +10,7 @@ A shareable one-page professional profile, published as a Claude artifact and ty
 - **Scale tiles.** Six tiles in a 3×2 grid (2×3 on phones). Keep the count a multiple of 6 or change the grid.
 - **Featured diagram.** An inline SVG of the PrimeHTTPD process architecture. It uses theme tokens only, so it works in light and dark.
 - **History timeline.** Generated from the `roles` array in the page script on a 2000–2027 axis. Roles with `lead: true` are drawn in the accent color.
+- **Theme toggle.** The page follows the viewer's light/dark setting by default. A small pill in the top-right of the header switches themes by setting `data-theme` on the root element. The choice is remembered per viewer in `localStorage`, and the page still works if storage is blocked.
 - **Contact block.** Email and phone are shown as selectable text with copy buttons, because `mailto:` and `tel:` links are unreliable inside artifacts.
 
 ## Editing rules
