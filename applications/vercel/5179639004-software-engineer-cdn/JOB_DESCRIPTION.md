@@ -12,6 +12,8 @@
 
 ## Exact Posting Text
 
+> The wording below is captured from the official posting. The qualification and nice-to-have subheadings normalize Vercel's single "What you need" list for repository ATS classification.
+
 ### About Vercel:
 
 Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.
@@ -28,6 +30,8 @@ This is a hybrid role with 3 in-office days per week in San Francisco or New Yor
 
 ### What you need
 
+#### Qualifications
+
 - 5+ years of relevant experience
 - Comfortable in Golang
 - Familiar with Cloud Services (e.g. AWS, Google Cloud, or others)
@@ -35,7 +39,13 @@ This is a hybrid role with 3 in-office days per week in San Francisco or New Yor
 - Deep experience with how to make high performance systems scale in the cloud
 - Want to help protect the Vercel platform and our customers from abuse
 - Are keen to experiment, challenge norms and deliver secure and reliable systems that delight Vercel's users
+
+#### Nice to have
+
 - Experience with Terraform, Kubernetes, Lua, React and Next.js are nice-to-have!
+
+#### Qualifications
+
 - Intrigued by tackling the complex challenges serving petabytes of data and billions of requests to millions of people
 
 ### Benefits & Compensation:
