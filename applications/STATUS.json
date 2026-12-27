@@ -5,7 +5,8 @@
     "total": 12,
     "by_status": {
       "unknown": 7,
-      "not_applied": 3,
+      "not_applied": 2,
+      "applied": 1,
       "closed": 2
     },
     "by_outcome": {
@@ -94,7 +95,7 @@
       "role": "Software Engineer, CDN",
       "requisition_id": "5179639004",
       "package": "applications/vercel/5179639004-software-engineer-cdn",
-      "status": "not_applied"
+      "status": "applied"
     }
   ]
 }
