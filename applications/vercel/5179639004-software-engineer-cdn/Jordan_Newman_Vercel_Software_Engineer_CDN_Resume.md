@@ -8,11 +8,11 @@ Marlboro, NJ | 347-739-4731 | phoem@mac.com | https://www.linkedin.com/in/jordan
 
 ## Summary
 
-Backend and infrastructure engineer with deep experience building and operating production web servers, CDN platforms, network services, abuse defenses, observability, and automation. Architected and operated infrastructure spanning approximately 3,000-4,000 servers, 10 CDN locations, and more than 65 Gbps of peak traffic. Built a high-performance C/FreeBSD HTTP/CDN runtime deployed across approximately 200 servers and supporting more than 150,000 concurrent connections. Combines low-level systems engineering, production debugging, and long-term reliability ownership with current cloud, Terraform, Kubernetes, and developer-platform work. Motivated by the challenge of securely serving data and requests at global edge scale.
+Backend and infrastructure engineer with more than 20 years of relevant experience building and operating production web servers, network protocols, CDN platforms, abuse defenses, observability, and automation. Architected and operated infrastructure spanning approximately 3,000-4,000 servers, 10 CDN locations, and more than 65 Gbps of peak traffic. Built a high-performance C/FreeBSD HTTP/CDN runtime deployed across approximately 200 servers and supporting more than 150,000 concurrent connections. Combines low-level systems engineering, production debugging, and long-term reliability ownership with current cloud, Terraform, Kubernetes, and developer-platform work. Intrigued by the complex challenges of serving petabytes of data and billions of requests to millions of people.
 
 ## Technical Skills
 
-- **Languages:** C, C++, Go, Python, Rust, TypeScript, JavaScript, Node.js, C#, Shell, Objective-C, PHP, Perl, Visual Basic
+- **Languages:** C, C++, Go (Golang), Python, Rust, TypeScript, JavaScript, Node.js, C#, Shell, Objective-C, PHP, Perl, Visual Basic
 - **Web Servers and Systems:** FreeBSD, Linux, HTTP, persistent connections, `kqueue`, `sendfile()`, shared memory, descriptor passing, non-blocking I/O, GDB, Valgrind, Linux `perf`
 - **CDN and Networking:** TCP/IP, DNS, BGP4, CDN architecture, socket programming, routing, anycast DNS, GeoDNS, NetFlow, SNMP, packet capture, libpcap
 - **Reliability and Security:** DDoS detection and mitigation, IPFW, production debugging, monitoring, health checks, telemetry, authentication, deployment automation
@@ -25,7 +25,8 @@ Backend and infrastructure engineer with deep experience building and operating 
 - Designed and deployed PrimeHTTPD, a high-performance C/FreeBSD HTTP/CDN runtime, across approximately 200 production servers supporting more than 150,000 concurrent connections.
 - Built event-driven networking, kernel-assisted zero-copy I/O, worker scheduling, descriptor passing, shared-memory telemetry, open-file and gzip caches, authentication, request routing, and operational reloads.
 - Helped design and operate multi-provider BGP, direct and exchange peering, private inter-PoP fiber, anycast DNS, and GeoDNS for multi-location edge infrastructure.
-- Built DDoS detection, analysis, and mitigation systems that kept customer services online during attacks involving up to approximately 750,000 unique source IP addresses.
+- Built DDoS detection, analysis, and mitigation systems to help protect the platform and customers from abuse, keeping services online during attacks involving up to approximately 750,000 unique source IP addresses.
+- Built custom systems that challenge conventional web-server norms and deliver secure, reliable production service for users.
 - Developed packet, DNS, NetFlow, monitoring, health-check, deployment, authentication, and security tooling for demanding production operations.
 
 ## Selected Systems Projects
