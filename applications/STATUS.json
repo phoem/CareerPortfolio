@@ -2,10 +2,10 @@
   "schema_version": 1,
   "generated_from": "applications/**/APPLICATION_STATUS.json",
   "summary": {
-    "total": 11,
+    "total": 12,
     "by_status": {
       "unknown": 7,
-      "not_applied": 2,
+      "not_applied": 3,
       "closed": 2
     },
     "by_outcome": {
@@ -88,6 +88,13 @@
       "role": "Embedded Software Engineer",
       "package": "applications/starlink/embedded-software-engineer",
       "status": "unknown"
+    },
+    {
+      "company": "Vercel",
+      "role": "Software Engineer, CDN",
+      "requisition_id": "5179639004",
+      "package": "applications/vercel/5179639004-software-engineer-cdn",
+      "status": "not_applied"
     }
   ]
 }

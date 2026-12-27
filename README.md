@@ -86,7 +86,18 @@ The employer posting associated with requisition JR39731 was verified as a Compu
 | Validation | `applications/openai/ca300a6d-compute-infrastructure/validation/` |
 | Status | Baseline drafted; not yet applied |
 
-### Fluidstack — Production Engineer, IaaS
+### Vercel - Software Engineer, CDN
+
+| Document | Path |
+|---|---|
+| Package | `applications/vercel/5179639004-software-engineer-cdn/` |
+| Resume source | `applications/vercel/5179639004-software-engineer-cdn/Jordan_Newman_Vercel_Software_Engineer_CDN_Resume.md` |
+| Job description | `applications/vercel/5179639004-software-engineer-cdn/JOB_DESCRIPTION.md` |
+| Evidence map | `applications/vercel/5179639004-software-engineer-cdn/EVIDENCE_MAP.md` |
+| Validation | `applications/vercel/5179639004-software-engineer-cdn/validation/` |
+| Status | Baseline drafted; not yet applied |
+
+### Fluidstack - Production Engineer, IaaS
 
 | Document | Path |
 |---|---|
