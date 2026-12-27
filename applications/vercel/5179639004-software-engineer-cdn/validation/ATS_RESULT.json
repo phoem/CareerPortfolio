@@ -1,8 +1,8 @@
 {
   "validator_version": "0.2.2",
-  "overall_score": 70,
-  "disposition": "Not Ready",
-  "targeted_complete": false,
+  "overall_score": 78,
+  "disposition": "Needs Revision",
+  "targeted_complete": true,
   "pass_number": 0,
   "categories": {
     "Artifact parseability and structure": {
@@ -21,23 +21,30 @@
       "weight": 10
     },
     "Required job-requirement evidence": {
-      "score": 0,
+      "score": 52,
       "findings": [
-        "No required requirements were available; targeted scoring is incomplete."
+        "Missing: 5+ years of relevant experience (matched: none).",
+        "Missing: Comfortable in Golang (matched: none).",
+        "Direct: Familiar with Cloud Services (e.g. AWS, Google Cloud, or others) (matched: cloud, services, aws, google).",
+        "Adjacent: Are knowledgeable and experienced with web servers, network protocols (matched: web, servers, network).",
+        "Direct: Deep experience with how to make high performance systems scale in the cloud (matched: deep, high, performance, systems, scale, cloud).",
+        "Adjacent: Want to help protect the Vercel platform and our customers from abuse (matched: platform, abuse).",
+        "Adjacent: Are keen to experiment, challenge norms and deliver secure and reliable systems that delight Vercel's users (matched: challenge, secure, systems).",
+        "Adjacent: Intrigued by tackling the complex challenges serving petabytes of data and billions of requests to millions of people (matched: complex, serving, data, requests)."
       ],
       "weight": 30
     },
     "Preferred job-requirement evidence": {
-      "score": 100,
+      "score": 55,
       "findings": [
-        "No explicit preferred requirements were listed."
+        "Adjacent: Experience with Terraform, Kubernetes, Lua, React and Next.js are nice-to-have! (matched: terraform, kubernetes, react)."
       ],
       "weight": 15
     },
     "Language and keyword quality": {
-      "score": 100,
+      "score": 90,
       "findings": [
-        "Language is specific, action-oriented, and readable."
+        "Qualification-language token coverage: 37.5%."
       ],
       "weight": 10
     },
@@ -52,8 +59,8 @@
   "critical_failures": [],
   "hashes": {
     "resume": "e85098ca5f43113e8b690443aead3b88c532c16dff352f17dfd73bd2d9049f43",
-    "docx": "15abd46569ab624fd63c626c6f1a048e65ecd2f8501569310fdf3df671fe6881",
-    "pdf": "82c56735e8f359a3db719d2396589039d1cf03117906853ff357771ba2e9f351",
-    "job": "c90b539dbbb9eca57f13fb82b25484fa32ade8f22e7cf3bc7ffe54631abda97d"
+    "docx": "36020cb7866c46ed063c53fd5146bfc7bde110e48048a0d8210e8a0b2ba56e35",
+    "pdf": "1202123d31ddcfce97f9f71c150362ea3ee527da22c81880bbfc567da49537bd",
+    "job": "0b66215ea2e46affa66ebf54c18bf587e1859644360e6a4831419741d528e454"
   }
 }
