@@ -1,7 +1,7 @@
 {
   "validator_version": "0.2.2",
-  "overall_score": 78,
-  "disposition": "Needs Revision",
+  "overall_score": 90,
+  "disposition": "Submission Ready",
   "targeted_complete": true,
   "pass_number": 0,
   "categories": {
@@ -21,16 +21,16 @@
       "weight": 10
     },
     "Required job-requirement evidence": {
-      "score": 52,
+      "score": 89,
       "findings": [
-        "Missing: 5+ years of relevant experience (matched: none).",
-        "Missing: Comfortable in Golang (matched: none).",
+        "Direct: 5+ years of relevant experience (matched: relevant).",
+        "Adjacent: Comfortable in Golang (matched: golang).",
         "Direct: Familiar with Cloud Services (e.g. AWS, Google Cloud, or others) (matched: cloud, services, aws, google).",
-        "Adjacent: Are knowledgeable and experienced with web servers, network protocols (matched: web, servers, network).",
-        "Direct: Deep experience with how to make high performance systems scale in the cloud (matched: deep, high, performance, systems, scale, cloud).",
-        "Adjacent: Want to help protect the Vercel platform and our customers from abuse (matched: platform, abuse).",
-        "Adjacent: Are keen to experiment, challenge norms and deliver secure and reliable systems that delight Vercel's users (matched: challenge, secure, systems).",
-        "Adjacent: Intrigued by tackling the complex challenges serving petabytes of data and billions of requests to millions of people (matched: complex, serving, data, requests)."
+        "Direct: Are knowledgeable and experienced with web servers, network protocols (matched: web, servers, network, protocols).",
+        "Adjacent: Deep experience with how to make high performance systems scale in the cloud (matched: high, performance, systems, cloud).",
+        "Direct: Want to help protect the Vercel platform and our customers from abuse (matched: help, protect, platform, customers, abuse).",
+        "Direct: Are keen to experiment, challenge norms and deliver secure and reliable systems that delight Vercel's users (matched: challenge, norms, deliver, secure, reliable, systems, users).",
+        "Direct: Intrigued by tackling the complex challenges serving petabytes of data and billions of requests to millions of people (matched: intrigued, complex, challenges, serving, petabytes, data, billions, requests)."
       ],
       "weight": 30
     },
@@ -42,9 +42,9 @@
       "weight": 15
     },
     "Language and keyword quality": {
-      "score": 90,
+      "score": 100,
       "findings": [
-        "Qualification-language token coverage: 37.5%."
+        "Qualification-language token coverage: 60.7%."
       ],
       "weight": 10
     },
@@ -58,9 +58,9 @@
   },
   "critical_failures": [],
   "hashes": {
-    "resume": "e85098ca5f43113e8b690443aead3b88c532c16dff352f17dfd73bd2d9049f43",
-    "docx": "36020cb7866c46ed063c53fd5146bfc7bde110e48048a0d8210e8a0b2ba56e35",
-    "pdf": "1202123d31ddcfce97f9f71c150362ea3ee527da22c81880bbfc567da49537bd",
+    "resume": "57523448fbdf3fde73d18919b04f6917fee700aba51ccdbad438826732317ba3",
+    "docx": "85ba3e1d4274da8166dad57250280788e0003abb463be21b5304c188690617af",
+    "pdf": "5e8998631fd421bb20f7f276c86ced0f400980b3e9b0288699a264d83006ad30",
     "job": "0b66215ea2e46affa66ebf54c18bf587e1859644360e6a4831419741d528e454"
   }
 }
