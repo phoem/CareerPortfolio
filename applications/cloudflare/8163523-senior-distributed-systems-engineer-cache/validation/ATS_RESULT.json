@@ -1,7 +1,7 @@
 {
   "validator_version": "0.2.2",
-  "overall_score": 88,
-  "disposition": "Strong",
+  "overall_score": 94,
+  "disposition": "Submission Ready",
   "targeted_complete": true,
   "pass_number": 0,
   "categories": {
@@ -21,27 +21,27 @@
       "weight": 10
     },
     "Required job-requirement evidence": {
-      "score": 74,
+      "score": 90,
       "findings": [
         "Direct: Minimum 4 years designing, building, and operating production software systems. (matched: designing, building, operating, production, software, systems.).",
-        "Adjacent: Strong proficiency in Rust, Go, C, or C++, with willingness to work in Rust. (matched: rust, go, c++).",
-        "Adjacent: Strong understanding of HTTP semantics and transport protocols such as TCP, TLS, and QUIC. (matched: http, semantics, tcp).",
+        "Direct: Strong proficiency in Rust, Go, C, or C++, with willingness to work in Rust. (matched: strong, proficiency, rust, go, c++).",
+        "Adjacent: Strong understanding of HTTP semantics and transport protocols such as TCP, TLS, and QUIC. (matched: strong, http, semantics, tcp).",
         "Direct: Experience designing secure, resilient, high-performance distributed systems. (matched: designing, secure, resilient, high-performance, distributed, systems.).",
         "Direct: Experience with Linux, networking, concurrency, and performance analysis. (matched: linux, networking, concurrency, performance).",
         "Direct: Production ownership including monitoring, debugging, incident response, and reliability improvement. (matched: production, ownership, monitoring, debugging, reliability, improvement.).",
         "Adjacent: Experience using metrics, logs, traces, profiling, and experiments to understand production behavior. (matched: profiling, understand, production).",
-        "Missing: Clear technical writing, communication, and cross-team project leadership. (matched: technical).",
+        "Direct: Clear technical writing, communication, and cross-team project leadership. (matched: clear, technical, writing, communication, cross-team, project).",
         "Direct: Willingness to use AI-assisted engineering tools while retaining accountability for correctness, security, and design quality. (matched: ai-assisted, engineering, while, correctness, security, design, quality.)."
       ],
       "weight": 30
     },
     "Preferred job-requirement evidence": {
-      "score": 70,
+      "score": 78,
       "findings": [
         "Direct: Rust or high-performance asynchronous systems. (matched: rust, high-performance, asynchronous, systems.).",
         "Direct: Caches, HTTP proxies, CDNs, distributed storage, or latency-sensitive data-plane services. (matched: caches, http, distributed, storage, latency-sensitive).",
         "Adjacent: Memory, disk I/O, resource-contention, and tail-latency analysis. (matched: memory, disk, i/o).",
-        "Adjacent: APIs or distributed control planes using event streaming, relational databases, or analytical systems. (matched: apis, distributed, planes, event, systems.).",
+        "Direct: APIs or distributed control planes using event streaming, relational databases, or analytical systems. (matched: apis, distributed, control, planes, event, relational, systems.).",
         "Adjacent: Kubernetes, Kafka, PostgreSQL, ClickHouse, or similar infrastructure. (matched: kubernetes, infrastructure.).",
         "Adjacent: Open-source contributions or multi-team engineering leadership. (matched: open-source, engineering)."
       ],
@@ -50,7 +50,7 @@
     "Language and keyword quality": {
       "score": 100,
       "findings": [
-        "Qualification-language token coverage: 51.1%."
+        "Qualification-language token coverage: 60.6%."
       ],
       "weight": 10
     },
@@ -64,9 +64,9 @@
   },
   "critical_failures": [],
   "hashes": {
-    "resume": "d20e4eb10e9f97a8d6c185f80d74356719477948dd1509b119effefb3c616238",
-    "docx": "d770373a51f9a9bcd379903dd6931aca13327e870220fcc4501f4598afeb3cba",
-    "pdf": "05bcab88df3f83a0d0db5b45dcc8ca037a32c727eb408afa612239de8317055b",
+    "resume": "aab2fe72b78a7a10f2b92b495b117f21b6b8d2c2f55aa59613fcb8e27f3ec5ba",
+    "docx": "529ba66d041b35531b99492c2bfd9a8ca9b104ea9a3564399bda1e0ca784c8ff",
+    "pdf": "72e83a6fa1c276038ed34506f20991d5f4939cd93b854724544f73e24fe08dbd",
     "job": "90302f46f17cf3c5e5abcfc5bc99bb8c6d8592581756aff4942ebae600a062ba"
   }
 }
