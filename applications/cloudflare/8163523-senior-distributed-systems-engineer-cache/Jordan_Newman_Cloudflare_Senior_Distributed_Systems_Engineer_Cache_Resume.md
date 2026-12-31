@@ -8,7 +8,7 @@ Marlboro, NJ | 347-739-4731 | phoem@mac.com | https://www.linkedin.com/in/jordan
 
 ## Summary
 
-Distributed-systems and infrastructure engineer with more than 20 years designing, building, and operating production software systems. Architected a high-performance C/FreeBSD HTTP and caching data plane deployed across approximately 200 servers and supporting more than 150,000 concurrent connections within CDN infrastructure spanning approximately 3,000-4,000 servers, 10 locations, and more than 65 Gbps of peak traffic. Combines deep C, HTTP/TCP, asynchronous I/O, storage-efficiency, networking, production debugging, and reliability ownership with a merged Rust open-source contribution and current AI-assisted platform engineering.
+Distributed-systems and infrastructure engineer with more than 20 years designing, building, and operating production software systems. Architected a high-performance C/FreeBSD HTTP and caching data plane deployed across approximately 200 servers and supporting more than 150,000 concurrent connections within CDN infrastructure spanning approximately 3,000-4,000 servers, 10 locations, and more than 65 Gbps of peak traffic. Brings strong C proficiency, HTTP/TCP depth, asynchronous I/O, storage-efficiency, networking, production debugging, and reliability ownership; willing to work in Rust, with a merged Rust open-source contribution and current AI-assisted platform engineering.
 
 ## Technical Skills
 
@@ -28,6 +28,7 @@ Distributed-systems and infrastructure engineer with more than 20 years designin
 - Implemented HTTP persistent connections, chunked encoding, ETags, conditional requests, authentication, request routing, and operational configuration reloads.
 - Built packet, DNS, NetFlow, health-check, monitoring, profiling, and DDoS systems to understand production behavior and continually improve reliability.
 - Contributed a merged Rust Azure Key Vault provider to cachix/secretspec with multiple authentication modes, validation, tests, documentation, and maintainer-review fixes.
+- Demonstrates clear technical writing, communication, and cross-team project leadership through architecture decisions, standards, documentation, mentoring, and platform support for about 12 teams.
 
 ## Selected Systems Projects
 
@@ -44,6 +45,11 @@ Distributed-systems and infrastructure engineer with more than 20 years designin
 - Built PrimeFlow for NetFlow v5 collection and PrimeBGP, a passive BGP4 speaker that processed route updates and maintained learned prefixes for policy-based rerouting.
 - Designed production health-check and monitoring software, including `sitecheck`, `slugd`, and `php-seclogd`, for large multi-location infrastructure.
 - Profiled and optimized CPU-intensive systems software with GDB, Valgrind, and Linux `perf`; diagnosed behavior across operating-system, storage, networking, and workload layers.
+
+### Nexus - AI-Assisted Control Plane
+
+- Design and build a local-first control plane with declarative multi-agent workflows, human approvals, default-deny tool permissions, layered knowledge, model routing, and auditable task execution.
+- Built APIs, server-sent event delivery, SQLite-backed relational state, model-usage telemetry, provider health checks, and circuit breakers for observable, accountable automation.
 
 ## Professional Experience
 
