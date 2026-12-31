@@ -4,4 +4,4 @@ Each Cloudflare posting has an isolated application package with its own officia
 
 | Requisition | Role | Package | Preparation | Application status |
 |---|---|---|---|---|
-| 8163523 | Senior Distributed Systems Engineer - Cache | `8163523-senior-distributed-systems-engineer-cache/` | Baseline drafted; awaiting CI review | Not applied |
+| 8163523 | Senior Distributed Systems Engineer - Cache | `8163523-senior-distributed-systems-engineer-cache/` | Submission ready; 94/100 | Not applied |

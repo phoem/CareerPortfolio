@@ -106,7 +106,7 @@ The employer posting associated with requisition JR39731 was verified as a Compu
 | Job description | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/JOB_DESCRIPTION.md` |
 | Evidence map | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/EVIDENCE_MAP.md` |
 | Validation | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/validation/` |
-| Status | Baseline drafted; not yet applied |
+| Status | Submission-ready resume; not yet applied |
 
 ### Fluidstack - Production Engineer, IaaS
 
