@@ -25,7 +25,7 @@ The Cache team builds and operates Cloudflare's high-performance reverse-proxy a
 - Reason about failure modes, blast radius, guardrails, cohorts, and rollback mechanisms.
 - Partner across product and engineering teams; mentor, review code, and improve standards and tooling.
 
-## Role Requirements (Must-Have Skills)
+## Required Qualifications
 
 - Minimum 4 years designing, building, and operating production software systems.
 - Strong proficiency in Rust, Go, C, or C++, with willingness to work in Rust.
@@ -37,7 +37,7 @@ The Cache team builds and operates Cloudflare's high-performance reverse-proxy a
 - Clear technical writing, communication, and cross-team project leadership.
 - Willingness to use AI-assisted engineering tools while retaining accountability for correctness, security, and design quality.
 
-## Nice-to-Have Skills
+## Preferred Qualifications
 
 - Rust or high-performance asynchronous systems.
 - Caches, HTTP proxies, CDNs, distributed storage, or latency-sensitive data-plane services.
