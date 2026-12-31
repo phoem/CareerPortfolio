@@ -97,6 +97,17 @@ The employer posting associated with requisition JR39731 was verified as a Compu
 | Validation | `applications/vercel/5179639004-software-engineer-cdn/validation/` |
 | Status | Baseline drafted; not yet applied |
 
+### Cloudflare - Senior Distributed Systems Engineer - Cache
+
+| Document | Path |
+|---|---|
+| Package | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/` |
+| Resume source | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/Jordan_Newman_Cloudflare_Senior_Distributed_Systems_Engineer_Cache_Resume.md` |
+| Job description | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/JOB_DESCRIPTION.md` |
+| Evidence map | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/EVIDENCE_MAP.md` |
+| Validation | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/validation/` |
+| Status | Baseline drafted; not yet applied |
+
 ### Fluidstack - Production Engineer, IaaS
 
 | Document | Path |

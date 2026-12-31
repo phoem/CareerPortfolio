@@ -2,10 +2,10 @@
   "schema_version": 1,
   "generated_from": "applications/**/APPLICATION_STATUS.json",
   "summary": {
-    "total": 12,
+    "total": 13,
     "by_status": {
       "unknown": 7,
-      "not_applied": 2,
+      "not_applied": 3,
       "applied": 1,
       "closed": 2
     },
@@ -43,6 +43,13 @@
       "package": "applications/anthropic/5110511008-developer-productivity",
       "status": "closed",
       "outcome": "not_selected"
+    },
+    {
+      "company": "Cloudflare",
+      "role": "Senior Distributed Systems Engineer - Cache",
+      "requisition_id": "8163523",
+      "package": "applications/cloudflare/8163523-senior-distributed-systems-engineer-cache",
+      "status": "not_applied"
     },
     {
       "company": "Fluidstack",

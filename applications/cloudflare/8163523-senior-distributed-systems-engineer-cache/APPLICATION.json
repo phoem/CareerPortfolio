@@ -1,0 +1,20 @@
+{
+  "company": "Cloudflare",
+  "role": "Senior Distributed Systems Engineer - Cache",
+  "requisition_id": "8163523",
+  "location": "Atlanta, GA; Austin, TX; Champaign, IL; New York, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+  "department": "Engineering",
+  "team": "Content Delivery - Cache",
+  "workplace": "Hybrid",
+  "source_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8163523",
+  "job_description": "JOB_DESCRIPTION.md",
+  "job_description_status": "official-page-capture-ats-normalized",
+  "job_description_captured_at": "2026-12-27",
+  "slug": "8163523-senior-distributed-systems-engineer-cache",
+  "artifacts": [
+    {
+      "type": "resume",
+      "source": "Jordan_Newman_Cloudflare_Senior_Distributed_Systems_Engineer_Cache_Resume.md"
+    }
+  ]
+}
