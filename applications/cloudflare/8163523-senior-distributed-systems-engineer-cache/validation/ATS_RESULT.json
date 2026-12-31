@@ -1,0 +1,59 @@
+{
+  "validator_version": "0.2.2",
+  "overall_score": 70,
+  "disposition": "Not Ready",
+  "targeted_complete": false,
+  "pass_number": 0,
+  "categories": {
+    "Artifact parseability and structure": {
+      "score": 100,
+      "findings": [
+        "DOCX token coverage versus Markdown: 100.0%.",
+        "PDF token coverage versus Markdown: 99.8%."
+      ],
+      "weight": 25
+    },
+    "Required-information completeness": {
+      "score": 100,
+      "findings": [
+        "Contact details, conventional sections, and work-history dates are present."
+      ],
+      "weight": 10
+    },
+    "Required job-requirement evidence": {
+      "score": 0,
+      "findings": [
+        "No required requirements were available; targeted scoring is incomplete."
+      ],
+      "weight": 30
+    },
+    "Preferred job-requirement evidence": {
+      "score": 100,
+      "findings": [
+        "No explicit preferred requirements were listed."
+      ],
+      "weight": 15
+    },
+    "Language and keyword quality": {
+      "score": 100,
+      "findings": [
+        "Language is specific, action-oriented, and readable."
+      ],
+      "weight": 10
+    },
+    "Human readability and positioning": {
+      "score": 100,
+      "findings": [
+        "The first third is role-specific and evidence is easy to scan."
+      ],
+      "weight": 10
+    }
+  },
+  "critical_failures": [],
+  "hashes": {
+    "resume": "d20e4eb10e9f97a8d6c185f80d74356719477948dd1509b119effefb3c616238",
+    "docx": "ee49a9c9d977bdc56f1453cd7c604363fb181e0e06b55a7fa28d8a8b88bf9e94",
+    "pdf": "1fceff9126339673c1ce69fdf70756f97fe742f76a860a71306720f9d97dfdc3",
+    "job": "975bc9fd8260ab74946dcc129a8b958a16a82577e790952d8a0f86b350cd8dfd"
+  }
+}
