@@ -95,7 +95,7 @@ The employer posting associated with requisition JR39731 was verified as a Compu
 | Job description | `applications/vercel/5179639004-software-engineer-cdn/JOB_DESCRIPTION.md` |
 | Evidence map | `applications/vercel/5179639004-software-engineer-cdn/EVIDENCE_MAP.md` |
 | Validation | `applications/vercel/5179639004-software-engineer-cdn/validation/` |
-| Status | Baseline drafted; not yet applied |
+| Status | Submission-ready resume; application submitted December 27, 2026 |
 
 ### Cloudflare - Senior Distributed Systems Engineer - Cache
 
@@ -106,7 +106,7 @@ The employer posting associated with requisition JR39731 was verified as a Compu
 | Job description | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/JOB_DESCRIPTION.md` |
 | Evidence map | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/EVIDENCE_MAP.md` |
 | Validation | `applications/cloudflare/8163523-senior-distributed-systems-engineer-cache/validation/` |
-| Status | Submission-ready resume; not yet applied |
+| Status | Submission-ready resume; application submitted December 31, 2026 |
 
 ### Fluidstack - Production Engineer, IaaS
 

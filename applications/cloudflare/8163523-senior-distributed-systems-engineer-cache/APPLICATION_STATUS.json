@@ -1,4 +1,13 @@
 {
   "schema_version": 1,
-  "status": "not_applied"
+  "status": "applied",
+  "history": [
+    {
+      "status": "applied",
+      "recorded_at": "2026-12-31",
+      "occurred_at": "2026-12-31",
+      "source": "Portfolio owner",
+      "note": "Jordan confirmed that the application was submitted."
+    }
+  ]
 }

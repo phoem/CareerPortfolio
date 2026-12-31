@@ -5,8 +5,8 @@
     "total": 13,
     "by_status": {
       "unknown": 7,
-      "not_applied": 3,
-      "applied": 1,
+      "not_applied": 2,
+      "applied": 2,
       "closed": 2
     },
     "by_outcome": {
@@ -49,7 +49,7 @@
       "role": "Senior Distributed Systems Engineer - Cache",
       "requisition_id": "8163523",
       "package": "applications/cloudflare/8163523-senior-distributed-systems-engineer-cache",
-      "status": "not_applied"
+      "status": "applied"
     },
     {
       "company": "Fluidstack",
